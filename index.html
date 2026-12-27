@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Funda: science study helper</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Funda</h1>
+  <p>Ask a high school science question in English or isiZulu. If Funda does not know, it says so.</p>
+</header>
+<main>
+  <form id="form">
+    <label for="question">Your question</label>
+    <div class="ask"><input id="question" autocomplete="off" maxlength="200" placeholder="How do plants make food?"><button>Ask</button></div>
+  </form>
+  <p id="examples">Try:
+    <button type="button">why do we need seat belts</button>
+    <button type="button">izitshalo zikwenza kanjani ukudla</button>
+    <button type="button">yini umsindo</button>
+    <button type="button">who won the world cup</button>
+  </p>
+  <section id="answer" aria-live="polite"></section>
+
+  <section class="quiz">
+    <h2>Quick quiz</h2>
+    <p id="sentence"></p>
+    <div id="options"></div>
+    <p id="result" role="status"></p>
+    <button id="another" type="button">Next question</button>
+  </section>
+
+  <details><summary>Topics covered</summary><ul id="topics"></ul></details>
+</main>
+<footer>Practice notes, not an official curriculum resource. <a href="https://github.com/smvisionworks/funda">Code and test results</a></footer>
+<script type="module" src="src/app.js"></script>
+</body>
+</html>

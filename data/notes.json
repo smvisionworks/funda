@@ -1,0 +1,206 @@
+[
+ {
+  "id": "cells",
+  "subject": "Life Sciences",
+  "topic": "Cell structure",
+  "text": "A cell is the smallest unit of life. The nucleus controls the cell and holds DNA. The cell membrane controls what enters and leaves. Plant cells also have a cell wall, a large vacuole and chloroplasts, which animal cells do not have."
+ },
+ {
+  "id": "mitochondria",
+  "subject": "Life Sciences",
+  "topic": "Mitochondria",
+  "text": "Mitochondria are the parts of a cell where aerobic respiration happens. They release energy from glucose. Cells that need a lot of energy, such as muscle cells, have many mitochondria."
+ },
+ {
+  "id": "photosynthesis",
+  "subject": "Life Sciences",
+  "topic": "Photosynthesis",
+  "text": "Photosynthesis is how green plants make their own food. Chlorophyll in the chloroplasts absorbs light energy. The plant uses carbon dioxide and water to make glucose, and oxygen is released."
+ },
+ {
+  "id": "respiration",
+  "subject": "Life Sciences",
+  "topic": "Cellular respiration",
+  "text": "Cellular respiration releases energy from glucose. Aerobic respiration uses oxygen and gives carbon dioxide and water. Anaerobic respiration happens without oxygen and releases much less energy. In human muscles it produces lactic acid."
+ },
+ {
+  "id": "osmosis",
+  "subject": "Life Sciences",
+  "topic": "Osmosis and diffusion",
+  "text": "Diffusion is the movement of particles from a high concentration to a low concentration. Osmosis is the movement of water through a selectively permeable membrane, from a high water potential to a low water potential."
+ },
+ {
+  "id": "mitosis",
+  "subject": "Life Sciences",
+  "topic": "Mitosis",
+  "text": "Mitosis is cell division that produces two identical daughter cells with the same number of chromosomes as the parent. Bodies use it for growth and repair. Its phases are prophase, metaphase, anaphase and telophase."
+ },
+ {
+  "id": "meiosis",
+  "subject": "Life Sciences",
+  "topic": "Meiosis",
+  "text": "Meiosis is cell division that produces four different cells with half the number of chromosomes. In humans it makes sperm and egg cells, called gametes. Crossing over during prophase one adds genetic variation."
+ },
+ {
+  "id": "dna",
+  "subject": "Life Sciences",
+  "topic": "DNA and RNA",
+  "text": "DNA is a double helix made of nucleotides. It carries the genetic code. Adenine pairs with thymine and guanine pairs with cytosine. RNA is a single strand and has uracil instead of thymine."
+ },
+ {
+  "id": "genetics",
+  "subject": "Life Sciences",
+  "topic": "Genes and inheritance",
+  "text": "A gene is a section of DNA that codes for a characteristic. Different forms of a gene are called alleles. A dominant allele shows even when only one copy is present. A recessive allele shows only when both copies are recessive."
+ },
+ {
+  "id": "heart",
+  "subject": "Life Sciences",
+  "topic": "The heart",
+  "text": "The human heart is a muscle with four chambers: two atria and two ventricles. The right side pumps blood to the lungs. The left side pumps blood to the rest of the body and has a thicker wall. Valves stop blood flowing backwards."
+ },
+ {
+  "id": "blood",
+  "subject": "Life Sciences",
+  "topic": "Blood",
+  "text": "Red blood cells carry oxygen using haemoglobin. White blood cells fight infection. Platelets help blood to clot. Plasma is the liquid part and carries food, waste and hormones."
+ },
+ {
+  "id": "lungs",
+  "subject": "Life Sciences",
+  "topic": "Breathing and gas exchange",
+  "text": "Gas exchange happens in the alveoli of the lungs. Oxygen moves into the blood and carbon dioxide moves out. When you breathe in, the diaphragm contracts and flattens, so the chest gets bigger and air flows in."
+ },
+ {
+  "id": "kidneys",
+  "subject": "Life Sciences",
+  "topic": "The kidneys",
+  "text": "The kidneys filter blood and make urine. The working unit of a kidney is the nephron. Kidneys remove urea and control how much water and salt stay in the body."
+ },
+ {
+  "id": "digestion",
+  "subject": "Life Sciences",
+  "topic": "Digestion",
+  "text": "Digestion breaks food into small molecules that the body can absorb. The stomach digests protein in acid. Most food is absorbed through the villi of the small intestine. The large intestine absorbs water."
+ },
+ {
+  "id": "enzymes",
+  "subject": "Life Sciences",
+  "topic": "Enzymes",
+  "text": "Enzymes are proteins that speed up chemical reactions in living things without being used up. Each enzyme fits a particular substrate. High temperature or the wrong pH can denature an enzyme, so it stops working."
+ },
+ {
+  "id": "brain",
+  "subject": "Life Sciences",
+  "topic": "The brain and nerves",
+  "text": "The cerebrum controls thinking, memory and voluntary movement. The cerebellum controls balance and muscle coordination. The medulla oblongata controls breathing and heartbeat. Neurons carry nerve impulses."
+ },
+ {
+  "id": "ecosystem",
+  "subject": "Life Sciences",
+  "topic": "Food chains and ecosystems",
+  "text": "In a food chain, producers make food from sunlight, consumers eat other organisms and decomposers break down dead material. Only about ten percent of the energy passes from one trophic level to the next."
+ },
+ {
+  "id": "evolution",
+  "subject": "Life Sciences",
+  "topic": "Natural selection",
+  "text": "Natural selection is how populations evolve. Individuals vary, and those with helpful characteristics survive and have more offspring. Over many generations those characteristics become common. Charles Darwin described this process."
+ },
+ {
+  "id": "newton1",
+  "subject": "Physical Sciences",
+  "topic": "Newton's first law",
+  "text": "Newton's first law says an object stays at rest, or keeps moving at constant velocity, unless a net force acts on it. This resistance to change is called inertia. It is why seat belts are needed when a car stops suddenly."
+ },
+ {
+  "id": "newton2",
+  "subject": "Physical Sciences",
+  "topic": "Newton's second law",
+  "text": "Newton's second law says a net force causes an object to accelerate in the direction of the force. Acceleration is directly proportional to net force and inversely proportional to mass. The formula is Fnet = ma."
+ },
+ {
+  "id": "newton3",
+  "subject": "Physical Sciences",
+  "topic": "Newton's third law",
+  "text": "Newton's third law says that when object A exerts a force on object B, object B exerts an equal force in the opposite direction on object A. These action and reaction forces act on different objects, so they do not cancel."
+ },
+ {
+  "id": "gravity",
+  "subject": "Physical Sciences",
+  "topic": "Weight and mass",
+  "text": "Mass is the amount of matter in an object and is measured in kilograms. Weight is the gravitational force on the object and is measured in newtons. On Earth, weight = mass x 9.8."
+ },
+ {
+  "id": "motion",
+  "subject": "Physical Sciences",
+  "topic": "Speed, velocity and acceleration",
+  "text": "Speed is distance divided by time. Velocity is displacement divided by time and includes direction. Acceleration is the rate of change of velocity and is measured in metres per second squared."
+ },
+ {
+  "id": "energy",
+  "subject": "Physical Sciences",
+  "topic": "Kinetic and potential energy",
+  "text": "Kinetic energy is the energy of movement, Ek = half mv squared. Gravitational potential energy depends on height, Ep = mgh. If there is no friction or air resistance, the total mechanical energy stays constant."
+ },
+ {
+  "id": "ohm",
+  "subject": "Physical Sciences",
+  "topic": "Ohm's law",
+  "text": "Ohm's law says the current through a conductor is directly proportional to the voltage across it, if the temperature stays constant. Resistance is measured in ohms. The formula is R = V divided by I."
+ },
+ {
+  "id": "circuits",
+  "subject": "Physical Sciences",
+  "topic": "Series and parallel circuits",
+  "text": "In a series circuit the current is the same everywhere and the voltage is shared. In a parallel circuit the voltage across each branch is the same and the current splits. If one bulb in a series circuit breaks, all the bulbs go out."
+ },
+ {
+  "id": "magnet",
+  "subject": "Physical Sciences",
+  "topic": "Magnets and electromagnetism",
+  "text": "Magnets have a north pole and a south pole. Like poles repel and unlike poles attract. A wire carrying electric current has a magnetic field around it. Moving a magnet through a coil induces a current."
+ },
+ {
+  "id": "waves",
+  "subject": "Physical Sciences",
+  "topic": "Waves and sound",
+  "text": "Frequency is the number of waves per second and is measured in hertz. Wave speed = frequency x wavelength. Sound is a longitudinal wave and needs a medium, so it cannot travel through empty space. High frequency gives a high pitch."
+ },
+ {
+  "id": "light",
+  "subject": "Physical Sciences",
+  "topic": "Refraction and reflection of light",
+  "text": "Reflection happens when light bounces off a surface. The angle of incidence equals the angle of reflection. Refraction is the bending of light when it changes speed as it enters a different medium, such as glass."
+ },
+ {
+  "id": "atom",
+  "subject": "Physical Sciences",
+  "topic": "The atom",
+  "text": "An atom has a nucleus of protons and neutrons, with electrons around it. Protons are positive, electrons are negative and neutrons have no charge. The atomic number is the number of protons."
+ },
+ {
+  "id": "bonding",
+  "subject": "Physical Sciences",
+  "topic": "Chemical bonds",
+  "text": "In a covalent bond, atoms share electrons. In an ionic bond, electrons move from a metal to a non-metal, which forms ions that attract each other. In a metallic bond, positive ions sit in a sea of delocalised electrons."
+ },
+ {
+  "id": "acids",
+  "subject": "Physical Sciences",
+  "topic": "Acids and bases",
+  "text": "An acid is a proton donor and a base is a proton acceptor. Acids have a pH below 7 and bases have a pH above 7. An acid and a base react to form a salt and water, which is called neutralisation."
+ },
+ {
+  "id": "rates",
+  "subject": "Physical Sciences",
+  "topic": "Rate of reaction",
+  "text": "A chemical reaction goes faster at higher temperature, higher concentration, larger surface area or with a catalyst. A catalyst lowers the activation energy and is not used up."
+ },
+ {
+  "id": "redox",
+  "subject": "Physical Sciences",
+  "topic": "Oxidation and reduction",
+  "text": "Oxidation is the loss of electrons and reduction is the gain of electrons. In a galvanic cell, oxidation happens at the anode and reduction happens at the cathode. Rusting is the oxidation of iron."
+ }
+]

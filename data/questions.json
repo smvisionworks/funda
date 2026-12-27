@@ -1,0 +1,376 @@
+{
+ "tune": [
+  {
+   "question": "what does the nucleus do in a cell",
+   "note": "cells",
+   "language": "en"
+  },
+  {
+   "question": "which part of the cell releases energy",
+   "note": "mitochondria",
+   "language": "en"
+  },
+  {
+   "question": "how do plants make food",
+   "note": "photosynthesis",
+   "language": "en"
+  },
+  {
+   "question": "difference between osmosis and diffusion",
+   "note": "osmosis",
+   "language": "en"
+  },
+  {
+   "question": "how many chambers are in the heart",
+   "note": "heart",
+   "language": "en"
+  },
+  {
+   "question": "what do white blood cells do",
+   "note": "blood",
+   "language": "en"
+  },
+  {
+   "question": "what is a nephron",
+   "note": "kidneys",
+   "language": "en"
+  },
+  {
+   "question": "state newtons second law",
+   "note": "newton2",
+   "language": "en"
+  },
+  {
+   "question": "what is the unit of resistance",
+   "note": "ohm",
+   "language": "en"
+  },
+  {
+   "question": "why cant sound travel in space",
+   "note": "waves",
+   "language": "en"
+  },
+  {
+   "question": "what is the pH of an acid",
+   "note": "acids",
+   "language": "en"
+  },
+  {
+   "question": "what does a catalyst do",
+   "note": "rates",
+   "language": "en"
+  },
+  {
+   "question": "izitshalo zikwenza kanjani ukudla",
+   "note": "photosynthesis",
+   "language": "zu"
+  },
+  {
+   "question": "umsebenzi wenhliziyo",
+   "note": "heart",
+   "language": "zu"
+  },
+  {
+   "question": "ngicela ungichazele nge osmosis",
+   "note": "osmosis",
+   "language": "mixed"
+  },
+  {
+   "question": "yini uzibuthe",
+   "note": "magnet",
+   "language": "zu"
+  },
+  {
+   "question": "who won the 2010 world cup",
+   "note": null,
+   "language": "en"
+  },
+  {
+   "question": "what is the capital of france",
+   "note": null,
+   "language": "en"
+  },
+  {
+   "question": "how do i bake bread",
+   "note": null,
+   "language": "en"
+  },
+  {
+   "question": "write my essay about apartheid",
+   "note": null,
+   "language": "en"
+  },
+  {
+   "question": "what is the quadratic formula",
+   "note": null,
+   "language": "en"
+  },
+  {
+   "question": "how does the stock market work",
+   "note": null,
+   "language": "en"
+  },
+  {
+   "question": "what causes earthquakes",
+   "note": null,
+   "language": "en"
+  },
+  {
+   "question": "what is a noun",
+   "note": null,
+   "language": "en"
+  }
+ ],
+ "test": [
+  {
+   "question": "why do plant cells have a cell wall",
+   "note": "cells",
+   "language": "en"
+  },
+  {
+   "question": "where does aerobic respiration take place",
+   "note": "mitochondria",
+   "language": "en"
+  },
+  {
+   "question": "which gas is released in photosynthesis",
+   "note": "photosynthesis",
+   "language": "en"
+  },
+  {
+   "question": "what happens when muscles have no oxygen",
+   "note": "respiration",
+   "language": "en"
+  },
+  {
+   "question": "what are the phases of mitosis",
+   "note": "mitosis",
+   "language": "en"
+  },
+  {
+   "question": "why are gametes different from each other",
+   "note": "meiosis",
+   "language": "en"
+  },
+  {
+   "question": "which base pairs with adenine",
+   "note": "dna",
+   "language": "en"
+  },
+  {
+   "question": "what is a recessive allele",
+   "note": "genetics",
+   "language": "en"
+  },
+  {
+   "question": "why is the left ventricle wall thicker",
+   "note": "heart",
+   "language": "en"
+  },
+  {
+   "question": "what carries oxygen in the blood",
+   "note": "blood",
+   "language": "en"
+  },
+  {
+   "question": "what does the diaphragm do when we breathe in",
+   "note": "lungs",
+   "language": "en"
+  },
+  {
+   "question": "where is most food absorbed",
+   "note": "digestion",
+   "language": "en"
+  },
+  {
+   "question": "what happens to enzymes at high temperature",
+   "note": "enzymes",
+   "language": "en"
+  },
+  {
+   "question": "which part of the brain controls balance",
+   "note": "brain",
+   "language": "en"
+  },
+  {
+   "question": "what do decomposers do",
+   "note": "ecosystem",
+   "language": "en"
+  },
+  {
+   "question": "explain natural selection",
+   "note": "evolution",
+   "language": "en"
+  },
+  {
+   "question": "why do we need seat belts",
+   "note": "newton1",
+   "language": "en"
+  },
+  {
+   "question": "do action and reaction forces cancel",
+   "note": "newton3",
+   "language": "en"
+  },
+  {
+   "question": "difference between mass and weight",
+   "note": "gravity",
+   "language": "en"
+  },
+  {
+   "question": "how do you calculate acceleration",
+   "note": "motion",
+   "language": "en"
+  },
+  {
+   "question": "formula for kinetic energy",
+   "note": "energy",
+   "language": "en"
+  },
+  {
+   "question": "what happens to the other bulbs when one breaks in series",
+   "note": "circuits",
+   "language": "en"
+  },
+  {
+   "question": "which magnetic poles attract",
+   "note": "magnet",
+   "language": "en"
+  },
+  {
+   "question": "what is refraction",
+   "note": "light",
+   "language": "en"
+  },
+  {
+   "question": "what charge does an electron have",
+   "note": "atom",
+   "language": "en"
+  },
+  {
+   "question": "how is a covalent bond formed",
+   "note": "bonding",
+   "language": "en"
+  },
+  {
+   "question": "what is rusting",
+   "note": "redox",
+   "language": "en"
+  },
+  {
+   "question": "how do kidneys clean the blood",
+   "note": "kidneys",
+   "language": "en"
+  },
+  {
+   "question": "izinso zenzani",
+   "note": "kidneys",
+   "language": "zu"
+  },
+  {
+   "question": "kwenzekani emaphashini uma siphefumula",
+   "note": "lungs",
+   "language": "zu"
+  },
+  {
+   "question": "yini umsindo",
+   "note": "waves",
+   "language": "zu"
+  },
+  {
+   "question": "chaza isisindo ne mass",
+   "note": "gravity",
+   "language": "mixed"
+  },
+  {
+   "question": "ngicela usizo nge mitosis",
+   "note": "mitosis",
+   "language": "mixed"
+  },
+  {
+   "question": "ubuchopho busebenza kanjani",
+   "note": "brain",
+   "language": "zu"
+  },
+  {
+   "question": "yini i-ohms law",
+   "note": "ohm",
+   "language": "mixed"
+  },
+  {
+   "question": "igazi lithwala ini",
+   "note": "blood",
+   "language": "zu"
+  },
+  {
+   "question": "who is the president of south africa",
+   "note": null,
+   "language": "en"
+  },
+  {
+   "question": "what is the best phone to buy",
+   "note": null,
+   "language": "en"
+  },
+  {
+   "question": "translate good morning to french",
+   "note": null,
+   "language": "en"
+  },
+  {
+   "question": "how do volcanoes erupt",
+   "note": null,
+   "language": "en"
+  },
+  {
+   "question": "how do i solve simultaneous equations",
+   "note": null,
+   "language": "en"
+  },
+  {
+   "question": "what is inflation",
+   "note": null,
+   "language": "en"
+  },
+  {
+   "question": "when did world war two start",
+   "note": null,
+   "language": "en"
+  },
+  {
+   "question": "what are the planets in the solar system",
+   "note": null,
+   "language": "en"
+  },
+  {
+   "question": "how do vaccines work",
+   "note": null,
+   "language": "en"
+  },
+  {
+   "question": "what is the boiling point of water",
+   "note": null,
+   "language": "en"
+  },
+  {
+   "question": "how does a car engine work",
+   "note": null,
+   "language": "en"
+  },
+  {
+   "question": "what is a food budget",
+   "note": null,
+   "language": "en"
+  },
+  {
+   "question": "ngubani umongameli",
+   "note": null,
+   "language": "zu"
+  },
+  {
+   "question": "yini isimo sezulu kusasa",
+   "note": null,
+   "language": "zu"
+  }
+ ]
+}

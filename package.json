@@ -1,0 +1,9 @@
+{
+  "name": "funda",
+  "version": "1.0.0",
+  "description": "Science study helper in English and isiZulu that says when it does not know",
+  "type": "module",
+  "private": true,
+  "scripts": { "test": "node --test", "eval": "node scripts/evaluate.js" },
+  "engines": { "node": ">=20" }
+}

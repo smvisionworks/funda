@@ -1,0 +1,35 @@
+:root { --ink: #22223a; --soft: #5d5d78; --blue: #2b3fb5; --pale: #e9ecfb; --sun: #ffd24a; --line: #cfd4ee; }
+* { box-sizing: border-box; }
+body { margin: 0; background: #fff; color: var(--ink); font: 18px/1.55 system-ui, sans-serif; }
+header { background: var(--sun); padding: 34px 20px 58px; }
+header > *, main, footer { max-width: 760px; margin-inline: auto; }
+h1 { font-size: 46px; line-height: 1; margin-block: 0 8px; }
+header > * { max-width: 720px; }
+header p { margin-block: 0; }
+main { padding: 0 20px; }
+h2 { font-size: 24px; margin: 0 0 8px; }
+form { background: #fff; border: 2px solid var(--ink); border-radius: 8px; padding: 16px; margin-top: -36px; }
+label { font-weight: 600; display: block; margin-bottom: 6px; }
+.ask { display: flex; gap: 10px; }
+input { flex: 1; min-width: 0; font: inherit; padding: 10px 12px; border: 1px solid var(--soft); border-radius: 5px; }
+button { font: inherit; cursor: pointer; border-radius: 5px; border: 1px solid var(--blue); padding: 8px 16px; color: var(--blue); background: #fff; }
+form button { background: var(--blue); color: #fff; font-weight: 600; }
+#examples, .related { color: var(--soft); font-size: 16px; }
+#examples button, .related button { border: 0; padding: 2px 4px; text-decoration: underline; background: none; font-size: 16px; }
+#answer:not(:empty) { border-left: 6px solid var(--blue); padding: 4px 0 4px 20px; margin: 28px 0; }
+.text { font-size: 20px; margin: 0 0 12px; }
+.source { font-weight: 600; margin: 0; }
+.why { color: var(--soft); font-size: 16px; margin: 4px 0; }
+.quiz { background: var(--pale); border-radius: 8px; padding: 22px; margin: 36px 0; }
+#sentence { font-size: 20px; }
+.blank { border-bottom: 3px solid var(--blue); font-weight: 600; }
+#options { display: flex; flex-wrap: wrap; gap: 10px; }
+#options button:disabled { opacity: 1; color: var(--soft); border-color: var(--line); cursor: default; }
+#options .right:disabled { background: #1c7a48; border-color: #1c7a48; color: #fff; }
+#options .wrong:disabled { background: #b3301f; border-color: #b3301f; color: #fff; }
+#result { min-height: 28px; font-weight: 600; }
+:focus-visible { outline: 3px solid #e07a00; outline-offset: 2px; }
+details ul { columns: 2; }
+footer { padding: 24px 20px 40px; color: var(--soft); font-size: 16px; }
+a { color: var(--blue); }
+@media (max-width: 540px) { details ul { columns: 1; } h1 { font-size: 38px; } }
